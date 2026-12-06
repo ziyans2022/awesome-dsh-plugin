@@ -1,0 +1,7 @@
+url: https://github.com/ziyans2022/undergrad-math-thesis-guide/tree/main/dsh-plugin
+name: ziyans2022/undergrad-math-thesis-guide#dsh-plugin
+category: skill
+description:
+  en: Registers the undergrad-math-thesis-guide skill (v2.6.1), an undergraduate mathematics thesis supervisor for math education, information and computing science, statistics and pure mathematics, covering topic selection, proposal, literature review, chapter writing, proof checking, experiments and code, review, revision and defense.
+  zh: '注册 undergrad-math-thesis-guide 技能（v2.6.1）：面向数学师范、信计、统计与基础数学专业的本科毕业论文导师，覆盖选题、开题、文献综述、章节写作、证明检查、实验与代码、审稿、修改直至答辩。'
+tarball: https://github.com/ziyans2022/undergrad-math-thesis-guide/releases/download/dsh-plugin-v2.6.1/dsh-undergrad-math-thesis-2.6.1.tgz
